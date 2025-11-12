@@ -1,0 +1,164 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8prdaZFbX2Q9rHL8YrwxJUv7nbwK-rxNUFpJjlM6l2lXDB3d2M6IkqdWfmJ4mTac4hK0&usqp=CAU");
+            border: 15px solid brown;
+        }
+        h1 {
+            text-align: center;
+            color: #d62828;
+            margin-top: 80px;
+        }
+        p {
+            text-align: center;
+            color: #333;
+            font-size: 18px;
+        }
+        .topnav {
+            background-color: #d62828;
+            overflow: hidden;
+            position: fixed;
+            width: calc(100% - 30px);
+            top: 0;
+            z-index: 1000;
+        }
+        .topnav button {
+            float: left;
+            background: none;
+            border: none;
+            color: #fff8f0;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+            cursor: pointer;
+        }
+        .topnav button:hover {
+            background-color: #fcbf49;
+            color: #000;
+        }
+        .topnav button.active {
+            background-color: #003049;
+            color: white;
+        }
+        footer {
+            position: fixed;
+            color: aliceblue;
+            background-color: black;
+            width: 100%;
+            left: 0px;
+            bottom: 0px;
+            text-align: center;
+            padding: 10px 0px;
+        }
+        .mySlides {
+            height: 500px;
+            width: 100%;
+            display: none;
+        }
+        #ami {
+            color: black;
+            animation: fadeInOut 3s ease-in-out infinite;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 20vw;
+            text-align: center;
+        }
+        #ami .mySlides {
+            height: auto;
+        }
+        @keyframes fadeInOut {
+            0% {
+                opacity: 0;
+                font-size: 10vw;
+                color: brown;
+            }
+            10% {
+                opacity: 1;
+                font-size: 13vw;
+                color: red;
+            }
+            30% {
+                opacity: 1;
+                font-size: 17vw;
+                color: orangered;
+            }
+            50% {
+                opacity: 1;
+                font-size: 20vw;
+                color: greenyellow;
+            }
+            70% {
+                opacity: 1;
+                font-size: 17vw;
+                color: mediumturquoise;
+            }
+            80% {
+                opacity: 1;
+                font-size: 13vw;
+                color: palevioletred;
+            }
+            90% {
+                opacity: 1;
+                font-size: 10vw;
+                color: maroon;
+            }
+            100% {
+                opacity: 0;
+                font-size: 5vw;
+                color: black;
+            }
+        }
+        #main-content {
+            padding-bottom: 60px;
+        }
+        body,
+html {
+height: 100%;
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+.pimg1,
+.pimg3 {
+position: relative;
+opacity: 0.75;
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+.pimg1 {
+background-image: url('https://img.freepik.com/premium-photo/white-corn-flour-sprinkling-macro-shot-flour-cloud-baking-ingredients-powdery-texture-action-shot-so_1308352-34800.jpg');
+min-height: 100vh;
+}
+.pimg3 {
+background-image: url('https://www.foodandwine.com/thmb/S4Xys0wnd7Xu9D-41jDVn1b9Iqc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/homemade-pizza-dough-FT-RECIPE0422-7d3aa2fbd4244e88afaff987753866d6.jpg');
+min-height: 400px;
+}
+.ptext {
+position: absolute;
+top: 50%;
+width: 100%;
+text-align: center;
+color: #000;
+font-size: 27px;
+letter-spacing: 8px;
+text-transform: uppercase;
+transform: translateY(-50%);
+}
+.ptext .border {
+background-color: #111;
+color: #fff;
+padding: 20px;
+}
+.ptext .border.trans {
+background-color: transparent;
+}
+.section {
+text-align: center;
+padding: 60px 30px;
+color: #dddddd;
+}
+.section-dark {
+background-color: #282e34;
+color: hsl(0, 0%, 87%);
+}
